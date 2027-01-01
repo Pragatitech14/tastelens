@@ -1,0 +1,389 @@
+{
+  "created_at": "2027-01-01T11:43:55+00:00",
+  "cutoff": 10,
+  "split": "dev",
+  "users": 300,
+  "reference": "popularity",
+  "tail_definition": "Tail recall counts only hidden games outside the 50 most liked in training data.",
+  "llm_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "cost_usd": "0.00000",
+  "dataset": {
+    "sources": {
+      "steam_games.json.gz": "20aaed0cbbb35a8a7e481b6941c18ad515c5808b5cf32767c163bcb36e3c7e0a",
+      "australian_user_reviews.json.gz": "a934bf74d8579bb25bc7bf24e652a87e2ccc91064e429a4cb4af5809178687a8"
+    },
+    "split": {
+      "seed": 20270101,
+      "min_likes": 5,
+      "held_out_per_user": 2,
+      "dev_users": 300,
+      "test_users": 1000
+    },
+    "counts": {
+      "games": 31993,
+      "users": 24380,
+      "reviews": 53196,
+      "train_users": 23080,
+      "dev_users": 300,
+      "test_users": 1000
+    }
+  },
+  "systems": [
+    {
+      "name": "popularity",
+      "recall": {
+        "value": 0.22333333333333333,
+        "low": 0.19166666666666668,
+        "high": 0.25666666666666665
+      },
+      "ndcg": {
+        "value": 0.1611115410537086,
+        "low": 0.1350036075878317,
+        "high": 0.18777957458423122
+      },
+      "tail_recall": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "ndcg_gain": null,
+      "distinct_games": 14,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "content",
+      "recall": {
+        "value": 0.043333333333333335,
+        "low": 0.02666666666666667,
+        "high": 0.06
+      },
+      "ndcg": {
+        "value": 0.023618599371795557,
+        "low": 0.014537273292204054,
+        "high": 0.0337293605621105
+      },
+      "tail_recall": {
+        "value": 0.031746031746031744,
+        "low": 0.013888888888888888,
+        "high": 0.051587301587301584
+      },
+      "ndcg_gain": {
+        "value": -0.13749294168191303,
+        "low": -0.16633510982838803,
+        "high": -0.10983736734840145
+      },
+      "distinct_games": 1058,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "collaborative",
+      "recall": {
+        "value": 0.19,
+        "low": 0.15833333333333333,
+        "high": 0.22333333333333333
+      },
+      "ndcg": {
+        "value": 0.1298862369625642,
+        "low": 0.10604266399115128,
+        "high": 0.1553173751930019
+      },
+      "tail_recall": {
+        "value": 0.023809523809523808,
+        "low": 0.00992063492063492,
+        "high": 0.041666666666666664
+      },
+      "ndcg_gain": {
+        "value": -0.031225304091144355,
+        "low": -0.05139323428652415,
+        "high": -0.011786647785656879
+      },
+      "distinct_games": 844,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "hybrid",
+      "recall": {
+        "value": 0.23666666666666666,
+        "low": 0.20333333333333334,
+        "high": 0.27166666666666667
+      },
+      "ndcg": {
+        "value": 0.17184098265523876,
+        "low": 0.14463615250447656,
+        "high": 0.20018647246403917
+      },
+      "tail_recall": {
+        "value": 0.00992063492063492,
+        "low": 0.0,
+        "high": 0.023809523809523808
+      },
+      "ndcg_gain": {
+        "value": 0.0107294416015302,
+        "low": -0.005664367537368098,
+        "high": 0.027221693583951868
+      },
+      "distinct_games": 139,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "hybrid_discovery",
+      "recall": {
+        "value": 0.13333333333333333,
+        "low": 0.10666666666666667,
+        "high": 0.1617083333333327
+      },
+      "ndcg": {
+        "value": 0.0820179470249724,
+        "low": 0.06372225028150642,
+        "high": 0.1011375352066579
+      },
+      "tail_recall": {
+        "value": 0.03968253968253968,
+        "low": 0.01984126984126984,
+        "high": 0.061507936507936505
+      },
+      "ndcg_gain": {
+        "value": -0.07909359402873618,
+        "low": -0.10702901944965981,
+        "high": -0.05124858872119825
+      },
+      "distinct_games": 703,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "llm_single_prompt",
+      "recall": {
+        "value": 0.14166666666666666,
+        "low": 0.11333333333333333,
+        "high": 0.17
+      },
+      "ndcg": {
+        "value": 0.09301499089543402,
+        "low": 0.07247056978154451,
+        "high": 0.11441417377855613
+      },
+      "tail_recall": {
+        "value": 0.07738095238095238,
+        "low": 0.047619047619047616,
+        "high": 0.10714285714285714
+      },
+      "ndcg_gain": {
+        "value": -0.06809655015827454,
+        "low": -0.09613573217702252,
+        "high": -0.04042998663112874
+      },
+      "distinct_games": 476,
+      "failures": 0,
+      "counters": {
+        "titles_proposed": 5980,
+        "titles_not_in_catalogue": 875
+      }
+    },
+    {
+      "name": "llm_v1_rank",
+      "recall": {
+        "value": 0.17666666666666667,
+        "low": 0.14666666666666667,
+        "high": 0.20833333333333334
+      },
+      "ndcg": {
+        "value": 0.11485205352749854,
+        "low": 0.09345619361207062,
+        "high": 0.13748070951063424
+      },
+      "tail_recall": {
+        "value": 0.04365079365079365,
+        "low": 0.023809523809523808,
+        "high": 0.06547619047619048
+      },
+      "ndcg_gain": {
+        "value": -0.046259487526210036,
+        "low": -0.0744726571271799,
+        "high": -0.018144667254475874
+      },
+      "distinct_games": 387,
+      "failures": 0,
+      "counters": {
+        "signals_proposed": 1075,
+        "signals_supported": 1067
+      }
+    },
+    {
+      "name": "llm_v2_add_fans",
+      "recall": {
+        "value": 0.22833333333333333,
+        "low": 0.19666666666666666,
+        "high": 0.26166666666666666
+      },
+      "ndcg": {
+        "value": 0.16215973343844403,
+        "low": 0.13675635057587734,
+        "high": 0.18902098576669235
+      },
+      "tail_recall": {
+        "value": 0.03373015873015873,
+        "low": 0.015873015873015872,
+        "high": 0.05555555555555555
+      },
+      "ndcg_gain": {
+        "value": 0.0010481923847354617,
+        "low": -0.01923717621603763,
+        "high": 0.020192433729246097
+      },
+      "distinct_games": 228,
+      "failures": 0,
+      "counters": {
+        "signals_proposed": 1075,
+        "signals_supported": 1067
+      }
+    },
+    {
+      "name": "llm_v3_blend",
+      "recall": {
+        "value": 0.235,
+        "low": 0.2,
+        "high": 0.27
+      },
+      "ndcg": {
+        "value": 0.1669001809825981,
+        "low": 0.13989408285777374,
+        "high": 0.19531037636270426
+      },
+      "tail_recall": {
+        "value": 0.017857142857142856,
+        "low": 0.005952380952380952,
+        "high": 0.03373015873015873
+      },
+      "ndcg_gain": {
+        "value": 0.005788639928889503,
+        "low": -0.011824133410965334,
+        "high": 0.022970041394237542
+      },
+      "distinct_games": 167,
+      "failures": 0,
+      "counters": {
+        "signals_proposed": 1075,
+        "signals_supported": 1067
+      }
+    },
+    {
+      "name": "llm_v4_no_inferred_tags",
+      "recall": {
+        "value": 0.24666666666666667,
+        "low": 0.21333333333333335,
+        "high": 0.2816666666666667
+      },
+      "ndcg": {
+        "value": 0.17568090851214208,
+        "low": 0.14881383816503238,
+        "high": 0.20480602755990318
+      },
+      "tail_recall": {
+        "value": 0.01984126984126984,
+        "low": 0.005952380952380952,
+        "high": 0.037698412698412696
+      },
+      "ndcg_gain": {
+        "value": 0.014569367458433492,
+        "low": -0.003232937349034085,
+        "high": 0.032235463392624945
+      },
+      "distinct_games": 189,
+      "failures": 0,
+      "counters": {
+        "signals_proposed": 1075,
+        "signals_supported": 1067
+      }
+    },
+    {
+      "name": "llm_v4_discovery",
+      "recall": {
+        "value": 0.18833333333333332,
+        "low": 0.15833333333333333,
+        "high": 0.22
+      },
+      "ndcg": {
+        "value": 0.11531657341919105,
+        "low": 0.0942195575364613,
+        "high": 0.1373950050251267
+      },
+      "tail_recall": {
+        "value": 0.047619047619047616,
+        "low": 0.025793650793650792,
+        "high": 0.07341269841269842
+      },
+      "ndcg_gain": {
+        "value": -0.04579496763451753,
+        "low": -0.07145067385413395,
+        "high": -0.019893458480022864
+      },
+      "distinct_games": 578,
+      "failures": 0,
+      "counters": {
+        "signals_proposed": 1075,
+        "signals_supported": 1067
+      }
+    }
+  ],
+  "final_system": "llm_v4_no_inferred_tags",
+  "final_comparisons": [
+    {
+      "rival": "llm_single_prompt",
+      "ndcg_gain": {
+        "value": 0.08266591761670804,
+        "low": 0.05753459327950675,
+        "high": 0.10920227433607001
+      },
+      "tail_gain": {
+        "value": -0.057539682539682536,
+        "low": -0.08531746031746032,
+        "high": -0.031746031746031744
+      }
+    },
+    {
+      "rival": "llm_v1_rank",
+      "ndcg_gain": {
+        "value": 0.060828854984643535,
+        "low": 0.0391364606376,
+        "high": 0.08266494126792674
+      },
+      "tail_gain": {
+        "value": -0.023809523809523808,
+        "low": -0.041666666666666664,
+        "high": -0.00992063492063492
+      }
+    },
+    {
+      "rival": "hybrid",
+      "ndcg_gain": {
+        "value": 0.0038399258569032932,
+        "low": -0.007621374096939593,
+        "high": 0.01518461968449992
+      },
+      "tail_gain": {
+        "value": 0.00992063492063492,
+        "low": -0.003968253968253968,
+        "high": 0.025793650793650792
+      }
+    },
+    {
+      "rival": "popularity",
+      "ndcg_gain": {
+        "value": 0.014569367458433492,
+        "low": -0.003232937349034085,
+        "high": 0.032235463392624945
+      },
+      "tail_gain": {
+        "value": 0.01984126984126984,
+        "low": 0.005952380952380952,
+        "high": 0.037698412698412696
+      }
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.1,
+      "popularity": 1.0
+    },
+    "recall": 0.23833333333333334,
+    "ndcg": 0.17197061783481415,
+    "tail_recall": 0.005952380952380952
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.5,
+      "popularity": 1.0
+    },
+    "recall": 0.23666666666666666,
+    "ndcg": 0.17184098265523876,
+    "tail_recall": 0.00992063492063492
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.0,
+      "popularity": 1.0
+    },
+    "recall": 0.23666666666666666,
+    "ndcg": 0.168096283829962,
+    "tail_recall": 0.005952380952380952
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.1,
+      "popularity": 0.5
+    },
+    "recall": 0.22833333333333333,
+    "ndcg": 0.16596094976470063,
+    "tail_recall": 0.01984126984126984
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.0,
+      "popularity": 0.5
+    },
+    "recall": 0.22666666666666666,
+    "ndcg": 0.1618245127301101,
+    "tail_recall": 0.015873015873015872
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 1.0,
+      "popularity": 1.0
+    },
+    "recall": 0.22833333333333333,
+    "ndcg": 0.147073770346631,
+    "tail_recall": 0.021825396825396824
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.5,
+      "popularity": 0.5
+    },
+    "recall": 0.215,
+    "ndcg": 0.14693924279646614,
+    "tail_recall": 0.01984126984126984
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.1,
+      "popularity": 0.0
+    },
+    "recall": 0.19,
+    "ndcg": 0.13185432880776501,
+    "tail_recall": 0.023809523809523808
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.0,
+      "popularity": 0.0
+    },
+    "recall": 0.19,
+    "ndcg": 0.1298862369625642,
+    "tail_recall": 0.023809523809523808
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 1.0,
+      "popularity": 0.5
+    },
+    "recall": 0.205,
+    "ndcg": 0.12360118830230092,
+    "tail_recall": 0.031746031746031744
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 0.5,
+      "popularity": 0.0
+    },
+    "recall": 0.17833333333333334,
+    "ndcg": 0.11147794441485641,
+    "tail_recall": 0.025793650793650792
+  },
+  {
+    "weights": {
+      "collaborative": 1.0,
+      "content": 1.0,
+      "popularity": 0.0
+    },
+    "recall": 0.13333333333333333,
+    "ndcg": 0.0820179470249724,
+    "tail_recall": 0.03968253968253968
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "created_at": "2027-01-01T11:20:46+00:00",
+  "cutoff": 10,
+  "split": "test",
+  "users": 1000,
+  "reference": "popularity",
+  "tail_definition": "Tail recall counts only hidden games outside the 50 most liked in training data.",
+  "llm_model": null,
+  "reasoning_effort": null,
+  "cost_usd": "0",
+  "dataset": {
+    "sources": {
+      "steam_games.json.gz": "20aaed0cbbb35a8a7e481b6941c18ad515c5808b5cf32767c163bcb36e3c7e0a",
+      "australian_user_reviews.json.gz": "a934bf74d8579bb25bc7bf24e652a87e2ccc91064e429a4cb4af5809178687a8"
+    },
+    "split": {
+      "seed": 20270101,
+      "min_likes": 5,
+      "held_out_per_user": 2,
+      "dev_users": 300,
+      "test_users": 1000
+    },
+    "counts": {
+      "games": 31993,
+      "users": 24380,
+      "reviews": 53196,
+      "train_users": 23080,
+      "dev_users": 300,
+      "test_users": 1000
+    }
+  },
+  "systems": [
+    {
+      "name": "popularity",
+      "recall": {
+        "value": 0.2445,
+        "low": 0.226,
+        "high": 0.2645
+      },
+      "ndcg": {
+        "value": 0.17543446450377997,
+        "low": 0.16051623018582106,
+        "high": 0.19140083481746584
+      },
+      "tail_recall": {
+        "value": 0.0,
+        "low": 0.0,
+        "high": 0.0
+      },
+      "ndcg_gain": null,
+      "distinct_games": 16,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "content",
+      "recall": {
+        "value": 0.0415,
+        "low": 0.0325,
+        "high": 0.051
+      },
+      "ndcg": {
+        "value": 0.02874334356201929,
+        "low": 0.02195117649923017,
+        "high": 0.03592796681153828
+      },
+      "tail_recall": {
+        "value": 0.04219948849104859,
+        "low": 0.029411764705882353,
+        "high": 0.055626598465473145
+      },
+      "ndcg_gain": {
+        "value": -0.14669112094176068,
+        "low": -0.16404185353607256,
+        "high": -0.1304030740659249
+      },
+      "distinct_games": 2095,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "collaborative",
+      "recall": {
+        "value": 0.215,
+        "low": 0.1969875,
+        "high": 0.2345
+      },
+      "ndcg": {
+        "value": 0.1566581365246332,
+        "low": 0.14227876578270393,
+        "high": 0.17245695176984838
+      },
+      "tail_recall": {
+        "value": 0.028132992327365727,
+        "low": 0.01854219948849105,
+        "high": 0.03900255754475703
+      },
+      "ndcg_gain": {
+        "value": -0.018776327979146752,
+        "low": -0.028669288876931372,
+        "high": -0.00874556018406059
+      },
+      "distinct_games": 1542,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "hybrid",
+      "recall": {
+        "value": 0.2535,
+        "low": 0.2345,
+        "high": 0.274
+      },
+      "ndcg": {
+        "value": 0.17636962357095817,
+        "low": 0.16168788702684284,
+        "high": 0.19175001691513788
+      },
+      "tail_recall": {
+        "value": 0.014066496163682864,
+        "low": 0.0076726342710997444,
+        "high": 0.021099744245524295
+      },
+      "ndcg_gain": {
+        "value": 0.0009351590671782222,
+        "low": -0.008462941596558138,
+        "high": 0.010274806990059024
+      },
+      "distinct_games": 232,
+      "failures": 0,
+      "counters": {}
+    },
+    {
+      "name": "hybrid_discovery",
+      "recall": {
+        "value": 0.152,
+        "low": 0.1355,
+        "high": 0.1685
+      },
+      "ndcg": {
+        "value": 0.09517053492578259,
+        "low": 0.08372435597701287,
+        "high": 0.10734098527136686
+      },
+      "tail_recall": {
+        "value": 0.06265984654731457,
+        "low": 0.0479539641943734,
+        "high": 0.07864450127877237
+      },
+      "ndcg_gain": {
+        "value": -0.08026392957799734,
+        "low": -0.09621887856974513,
+        "high": -0.06555915388938262
+      },
+      "distinct_games": 1356,
+      "failures": 0,
+      "counters": {}
+    }
+  ]
+}
