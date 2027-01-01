@@ -4,6 +4,11 @@ TasteLens turns a player's game reviews into a taste profile they can read, chec
 recommends games from it. Every AI-written claim about a player must quote that player's own
 review. Claims whose quotes cannot be found are removed before anyone sees them.
 
+[![TasteLens showing a taste profile with quotes from the player's reviews](docs/demo/preview.jpg)](docs/demo/tastelens-demo.mp4)
+
+**[Watch the demo](docs/demo/tastelens-demo.mp4)** (75 seconds, no sound). It shows the real app with
+real AI output. Long waits are shortened.
+
 The project is built around one question: **does the LLM actually beat simple methods?** An
 evaluation on real Steam users compares every version against strong baselines.
 
